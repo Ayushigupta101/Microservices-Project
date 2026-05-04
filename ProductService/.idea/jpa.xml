@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PersistenceUnitSettings">
+    <persistence-units>
+      <persistence-unit moduleName="ProductService" name="ProductService" framework="JPA" ormUnit="ProductService:ProductService" defaultDataSourceId="63bda606-2da7-4b4b-b535-9657625a7e1e" />
+    </persistence-units>
+  </component>
+</project>
